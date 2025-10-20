@@ -96,14 +96,8 @@ Proyek ini mengajarkan:
 - Handling transaksi blockchain
 - Best practices dalam pengembangan dApp
 
-## 📄 License
-
-MIT License
-
 ## 👨‍💻 Author
 
 Im-A-Nuel
 
 ---
-
-**Catatan**: Ini adalah proyek pembelajaran. Untuk produksi, diperlukan audit keamanan dan pengujian yang lebih menyeluruh.
